@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DiagramRoom for ChatGPT | Review walkthrough</title>
+<style>
+:root { color-scheme: light; font-family: system-ui, sans-serif; background: #f4f6fb; color: #101829; }
+body { margin: 0; }
+main { max-width: 58rem; margin: auto; padding: clamp(1rem, 4vw, 3rem); }
+h1, h2, h3 { line-height: 1.2; }
+p { line-height: 1.65; }
+video { display: block; background: #101829; width: 100%; aspect-ratio: 16 / 9; border-radius: .65rem; }
+a { color: #154294; }
+a:focus-visible { outline: 3px solid #154294; outline-offset: 4px; }
+ol { padding-inline-start: 1.75rem; }
+time { color: #384d72; font-variant-numeric: tabular-nums; margin-inline-end: .45rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>DiagramRoom for ChatGPT</h1>
+<p>Staging walkthrough assembled from archived ChatGPT results and redacted captures. The video includes English narration and captions.</p>
+<video controls playsinline preload="metadata" aria-label="DiagramRoom for ChatGPT staging walkthrough">
+  <source src="walkthrough.mp4" type="video/mp4">
+  <track src="captions.vtt" kind="captions" srclang="en" label="English" default>
+  <a href="walkthrough.mp4">Download the walkthrough</a>
+</video>
+<p><a href="walkthrough.mp4" download>Download the video</a> · <a href="captions.vtt" download>Download captions</a></p>
+<h2>Transcript</h2>
+<ol>
+<li><h3><time>00:00</time> Connection and consent</h3><p>This walkthrough uses archived results from DiagramRoom&#x27;s staging connector for ChatGPT. DiagramRoom asks the reviewer to approve read access before previewing drawings.</p></li>
+<li><h3><time>00:11</time> P1 · Preview a drawing</h3><p>The Review flow preview shows Draft, Review, and Publish linked in order. The reviewer opened the saved drawing with the Open in DiagramRoom button.</p></li>
+<li><h3><time>00:21</time> P2 · Preview an empty drawing</h3><p>The Empty review board shows that there is nothing to preview yet. The same button opens the saved empty drawing in DiagramRoom.</p></li>
+<li><h3><time>00:29</time> P3 · Create in Personal</h3><p>ChatGPT created a drawing titled Draft, Review, Publish in the reviewer&#x27;s Personal workspace. The DiagramRoom preview shows three nodes connected top to bottom.</p></li>
+<li><h3><time>00:40</time> P4 · Create in a selected team</h3><p>The connector created Intake review in the selected team. The reopened drawing matches the preview. Receive intake points to Review intake, which branches to Approve intake and Return intake.</p></li>
+<li><h3><time>00:52</time> P5 · Propose a change</h3><p>The Suggestions panel shows a pending rename from Draft to Write. The saved drawing stays unchanged until the reviewer accepts the proposal in DiagramRoom.</p></li>
+<li><h3><time>01:02</time> N1 · Private drawing</h3><p>The connector refused the request for a drawing in a separate private workspace. The reply has no drawing title, contents, preview, or open link.</p></li>
+<li><h3><time>01:12</time> N2 · Unselected workspace</h3><p>ChatGPT could not specify the Finance workspace through the create tool and stopped. The user-selected workspace stayed in effect, and no new drawing was saved.</p></li>
+<li><h3><time>01:23</time> N3 · Accept and share</h3><p>ChatGPT directs the reviewer to DiagramRoom to accept a proposal or change sharing. The proposal remained pending and the drawing remained private.</p></li>
+<li><h3><time>01:33</time> Workspace policy off</h3><p>A fresh preview call was refused while API and MCP access was off for the selected team. The reply says DiagramRoom access is turned off. The original workspace policy was restored.</p></li>
+<li><h3><time>01:46</time> Revoked connection</h3><p>The reviewer revoked the grant in DiagramRoom Connected agents. The old connection requested reconnection and showed no preview. The reviewer then removed the connector.</p></li>
+<li><h3><time>01:56</time> Ordinary MCP discovery</h3><p>After revocation, ordinary DiagramRoom MCP discovery still returned HTTP 200 and advertised its own resource.</p></li>
+</ol>
+</main>
+</body>
+</html>
